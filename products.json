@@ -1,0 +1,125 @@
+{
+  "saraga": [
+    {
+      "name": "زيت اولين",
+      "price": "58.8 ج.م",
+      "image": "images/olein.jpg"
+    },
+    {
+      "name": "زيت صويا",
+      "price": "70 ج.م",
+      "image": "images/soya.jpg"
+    },
+    {
+      "name": "طحينه سمسم",
+      "price": "120 ج.م",
+      "image": "images/tahina-sesame.jpg"
+    },
+    {
+      "name": "طحينه سوداني",
+      "price": "60 ج.م",
+      "image": "images/tahina-peanut.jpg"
+    },
+    {
+      "name": "زيت حار",
+      "price": "100 ج.م",
+      "image": "images/spicy-oil.jpg"
+    },
+    {
+      "name": "جبنة قديمة",
+      "price": "100 ج.م",
+      "image": "images/old-cheese.jpg"
+    },
+    {
+      "name": "سمنة سايبة",
+      "price": "100 ج.م",
+      "image": "images/free-ghee.jpg"
+    },
+    {
+      "name": "عسل اسود",
+      "price": "40 ج.م",
+      "image": "images/black-honey.jpg"
+    },
+    {
+      "name": "سمنة جنة 1.5",
+      "price": "165 ج.م",
+      "image": "images/ganna-ghee-1-5.jpg"
+    },
+    {
+      "name": "سمنة جنة 700",
+      "price": "85 ج.م",
+      "image": "images/ganna-ghee-700.jpg"
+    },
+    {
+      "name": "سمنة روابي 1.5",
+      "price": "165 ج.م",
+      "image": "images/roabi-ghee-1-5.jpg"
+    },
+    {
+      "name": "سمنة روابي 700",
+      "price": "85 ج.م",
+      "image": "images/roabi-ghee-700.jpg"
+    },
+    {
+      "name": "زيت توحا 500",
+      "price": "45 ج.م",
+      "image": "images/toha-500.jpg"
+    },
+    {
+      "name": "زيت توحا 1L",
+      "price": "70 ج.م",
+      "image": "images/toha-1l.jpg"
+    },
+    {
+      "name": "زيت توحا 2L",
+      "price": "145 ج.م",
+      "image": "images/toha-2l.jpg"
+    },
+    {
+      "name": "زيت حلوة 700",
+      "price": "60 ج.م",
+      "image": "images/helwa-700.jpg"
+    },
+    {
+      "name": "زيت حلوة 3L",
+      "price": "165 ج.م",
+      "image": "images/helwa-3l.jpg"
+    },
+    {
+      "name": "زيت حلوة 5L",
+      "price": "315 ج.م",
+      "image": "images/helwa-5l.jpg"
+    },
+    {
+      "name": "زيت قلية 5L",
+      "price": "315 ج.م",
+      "image": "images/fry-oil-5l.jpg"
+    },
+    {
+      "name": "زيت هدية 5L",
+      "price": "315 ج.م",
+      "image": "images/hedya-5l.jpg"
+    }
+  ],
+
+  "attara": [
+    {
+      "name": "قرفة مطحونة",
+      "price": "50 ج.م",
+      "image": "images/cinnamon.jpg"
+    },
+    {
+      "name": "كمون",
+      "price": "30 ج.م",
+      "image": "images/cumin.jpg"
+    }
+  ],
+
+  "3lafa": [
+    {
+      "name": "شاي علافة",
+      "price": "25 ج.م",
+      "image": "images/tea.jpg"
+    }
+  ]
+}
